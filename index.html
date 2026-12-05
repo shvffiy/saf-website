@@ -1,0 +1,146 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home | Saffiyah's Little Diary</title>
+
+
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka&family=Nunito&display=swap" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="css/style.css">
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+
+<div class="floaty">
+  <span style="left:8%">&hearts;</span>
+  <span style="left:28%; animation-delay:3s">&#10022;</span>
+  <span style="left:50%; animation-delay:6s">&hearts;</span>
+  <span style="left:72%; animation-delay:2s">&#10022;</span>
+  <span style="left:92%; animation-delay:5s">&hearts;</span>
+</div>
+
+<div class="page">
+
+  
+  <marquee>&hearts; Welcome to my little diary &hearts; Thanks for stopping by &#10022; Make yourself comfy &amp; enjoy !! &hearts;</marquee>
+
+
+  <header>
+    <h1>Dearest Gentle Reader <span class="bow">&#127872;</span></h1>
+    <p class="subtitle">~ welcome to my digital diary ~</p>
+  </header>
+
+  
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="biodata.html">Biodata</a>
+    <a href="experience.html">Experience</a>
+    <a href="education.html">Education</a>
+    <a href="family.html">Family</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="sitemap.html">Site map</a>
+  </nav>
+
+
+<div class="tools">
+    <span>Text size:</span>
+    <button onclick="textSize(14)">A-</button>
+    <button onclick="textSize(16)">A</button>
+    <button onclick="textSize(20)">A+</button>
+    <button onclick="toggleContrast()">High contrast</button>
+    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
+      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/Saf-website">
+      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+
+  <main>
+
+ 
+    <section class="polaroid">
+      <span class="tape"></span>
+      <img src="images/profile.jpg" alt="Photo of Aisyah Saffiyah">
+      <p>me!! &hearts;</p>
+    </section>
+
+   
+    <section class="card">
+      <h2>A Little About Me &hearts;</h2>
+      <p>
+        Hiii! I'm <b>Aisyah Saffiyah Binti Yahaya</b> and you can call me Saffiyah<sub>(Saf/Seph)</sub> &lt;3. I am a <i>student</i> at
+        <abbr title="Universiti Teknologi MARA">UiTM</abbr> Segamat, Johor.
+        Welcome to my little world! This is where I share a glimpse of my life, my interests, the things I love and little moments that make me happy.
+
+Take a look around and get to know me a little better!
+      </p>
+     
+      <h3>Things I adore</h3>
+      <ul>
+        <li>Music and Movies</li>
+        <li>Cozy rainy days</li>
+        <li>Cafe hopping</li>
+      </ul>
+
+      <p class="stickers">&#127800; &#129528; &#9749; &#127872; &#11088; &#128062; &#128248; &#128140;</p>
+    </section>
+
+  </main>
+
+<div class="room">
+  <h2>&hearts; Explore my room &hearts;</h2>
+  <p>Tap the things in my room to visit my pages!</p>
+
+  <img src="images/room.png" width="1125" height="750" usemap="#roommap" alt="My pink dreamy bedroom. Click on things to visit my pages.">
+
+  <map name="roommap">
+    <area shape="rect" coords="856,404,1106,483" href="family.html#cats" alt="My cats" title="Meet my cats!">
+    <area shape="rect" coords="396,608,798,718" href="gallery.html" alt="Camera and photo album" title="Gallery">
+    <area shape="rect" coords="15,74,292,292"   href="gallery.html" alt="Polaroid wall" title="Gallery">
+    <area shape="rect" coords="0,322,396,658"   href="biodata.html" alt="Desk" title="Biodata">
+    <area shape="rect" coords="381,0,770,534"   href="experience.html" alt="Window" title="Experience">
+    <area shape="rect" coords="772,66,1098,249"  href="education.html" alt="Bookshelf" title="Education">
+    <area shape="rect" coords="704,308,1125,724" href="family.html" alt="Bed" title="Family">
+  </map>
+</div>
+
+  <div class="clock-box">
+    <p>&hearts; it's currently &hearts;</p>
+    <p id="clock"></p>
+    <p id="greeting"></p>
+  </div>
+
+<div class="music-box">
+  <h3>&#9835; Now playing: Angel Bite &#9835;</h3>
+  
+  <p>Play my favourite tune here:</p>
+  <audio controls>
+    <source src="media/angelbite.mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+</div>
+
+<div class="socmed">
+  <h3>&hearts; Find me on &hearts;</h3>
+  <a href="https://www.instagram.com/vyffis" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
+  <a href="https://www.tiktok.com/@rhysffy" target="_blank"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+  <a href="https://t.me/ellonepe" target="_blank"><i class="fa-brands fa-telegram"></i> Telegram</a>
+</div>
+
+  <footer>
+    <hr>
+    <p>&copy; 2026 Aisyah Saffiyah. Made with &hearts; for IMD318, UiTM.</p>
+    <p>Created and last updated: 1 December 2026</p>
+  </footer>
+
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
