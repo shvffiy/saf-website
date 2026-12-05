@@ -68,7 +68,7 @@ function showPage(n) {
     pages[i].style.display = "none";
   }
   pages[n].style.display = "block";
-  
+
   var pagenumEl = document.getElementById("pagenum");
   if (pagenumEl) {
     pagenumEl.innerHTML = "Page " + (n + 1) + " of " + pages.length;
@@ -94,6 +94,7 @@ if (document.getElementsByClassName("book-page").length > 0) {
   showPage(0);
 }
 
+// open a specific photobook page when the link has #something (used by the site map)
 if (window.location.hash) {
   var wanted = window.location.hash.replace("#", "");
   var allPages = document.getElementsByClassName("book-page");
@@ -104,3 +105,4 @@ if (window.location.hash) {
       document.getElementsByClassName("book")[0].scrollIntoView();
     }
   }
+}
