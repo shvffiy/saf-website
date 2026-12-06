@@ -54,12 +54,15 @@
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
   <main>
 
@@ -71,7 +74,7 @@
     </section>
 
    
-    <section class="card">
+    <section class="card" id="about">
       <h2>A Little About Me &hearts;</h2>
       <p>
         Hiii! I'm <b>Aisyah Saffiyah Binti Yahaya</b> and you can call me Saffiyah<sub>(Saf/Seph)</sub> &lt;3. I am a <i>student</i> at
@@ -93,7 +96,7 @@ Take a look around and get to know me a little better!
 
   </main>
 
-<div class="room">
+<div class="room" id="room">
   <h2>&hearts; Explore my room &hearts;</h2>
   <p>Tap the things in my room to visit my pages!</p>
 
@@ -110,13 +113,13 @@ Take a look around and get to know me a little better!
   </map>
 </div>
 
-  <div class="clock-box">
+  <div class="clock-box" id="time">
     <p>&hearts; it's currently &hearts;</p>
     <p id="clock"></p>
     <p id="greeting"></p>
   </div>
 
-<div class="music-box">
+<div class="music-box" id="song">
   <h3>&#9835; Now playing: Angel Bite &#9835;</h3>
   
   <p>Play my favourite tune here:</p>
@@ -126,7 +129,7 @@ Take a look around and get to know me a little better!
   </audio>
 </div>
 
-<div class="socmed">
+<div class="socmed" id="social">
   <h3>&hearts; Find me on &hearts;</h3>
   <a href="https://www.instagram.com/vyffis" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a>
   <a href="https://www.tiktok.com/@rhysffy" target="_blank"><i class="fa-brands fa-tiktok"></i> TikTok</a>
