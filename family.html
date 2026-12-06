@@ -41,17 +41,20 @@
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
 
   <main>
 
-<h2 class="ribbon">Our Family Photo</h2>
+<h2 class="ribbon" id="photo">Our Family Photo</h2>
     <p class="center">&#128073; Tap a person to see their photocard!</p>
 
     <div class="family-photo">
@@ -68,7 +71,7 @@
 </map>
 </div>
 
-    <h2 class="ribbon">The Binder</h2>
+    <h2 class="ribbon" id="binder">The Binder</h2>
 
     <div class="binder">
 
