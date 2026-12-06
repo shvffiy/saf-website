@@ -1,6 +1,6 @@
 body {
   margin: 0;
-  padding: 12px;            
+  padding: 12px;          
   background-image: url(../images/gingham.png);
   background-color: #FFD6E7;
   font-family: 'Nunito', sans-serif;
@@ -8,7 +8,7 @@ body {
 }
 
 .page {
-  width: auto;               
+  width: auto;            
   margin: 0;
   background-color: #FFF0F5;
   border: 4px dotted #F48FB8;
@@ -914,7 +914,6 @@ audio {
   margin-bottom: 15px;
 }
 
-
 footer a {
   color: #9B5578;
 }
@@ -923,7 +922,6 @@ footer a {
   color: #9B5578;
   font-weight: bold;
 }
-
 
 body.contrast {
   background-image: none;
@@ -953,6 +951,49 @@ body.contrast .page a {
 
 body.contrast .ribbon,
 body.contrast th {
+  background-color: black;
+  color: white;
+}
+
+.results {
+  width: 70%;
+  margin: 0 auto 20px;
+  padding: 10px 20px;
+  background-color: white;
+  border: 3px dashed #F48FB8;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.results:empty {
+  display: none;
+}
+
+.results a {
+  color: #9B5578;
+  font-weight: bold;
+}
+
+.results p {
+  margin: 5px 0;
+}
+
+.help-btn {
+  display: inline-block;
+  background-color: #9B5578;
+  color: white;
+  border: 2px solid white;
+  border-radius: 20px;
+  padding: 1px 10px;
+  margin: 2px;
+  text-decoration: none;
+}
+
+.help-btn:hover {
+  background-color: #F48FB8;
+}
+
+body.contrast .page a.help-btn {
   background-color: black;
   color: white;
 }
