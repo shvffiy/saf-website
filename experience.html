@@ -42,12 +42,15 @@
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
   <p class="jump">
     Jump to:
@@ -218,14 +221,14 @@
       <div class="bar"><div class="fill" style="width: 85%">85%</div></div>
     </div>
 
-    <h3>Things I want to try next</h3>
+    <h3 id="next">Things I want to try next</h3>
     <ul class="stars">
       <li>Further my study to become a counsellor. </li>
       <li>Learn how to build a bigger website</li>
       <li>Meet more people outside my comfort zone</li>
     </ul>
 
-    <div class="pep">
+    <div class="pep" id="pep">
       <button onclick="pepTalk()">Tap for a little pep talk &hearts;</button>
       <p id="peptalk">...</p>
     </div>
