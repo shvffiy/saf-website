@@ -6,7 +6,7 @@
 
 
   <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Fredoka&family=Nunito&display=swap" rel="stylesheet">
-s
+
   
   <link rel="stylesheet" href="css/style.css">
 
@@ -47,12 +47,15 @@ s
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
   <main>
 
@@ -120,7 +123,20 @@ s
             <li><a href="gallery.html#end">The end</a></li>
           </ul>
         </li>
+              <li><a href="sitemap.html#accessibility">Accessibility help</a> - tools and tips for using this website</li>
       </ol>
+    </div>
+
+    <h2 class="ribbon" id="accessibility">Accessibility help</h2>
+
+    <div class="paper sitemap">
+      <p>Tools that can make this website easier to use:</p>
+      <ul>
+        <li><a href="https://www.nvaccess.org/download/" target="_blank">NVDA</a> - a free screen reader for Windows</li>
+        <li><a href="https://support.microsoft.com/en-us/help/22798" target="_blank">Windows Narrator</a> - the screen reader built into Windows, with a complete guide</li>
+        <li><a href="https://support.google.com/chrome/answer/96810" target="_blank">Zoom in Chrome</a> - make text, images and videos bigger</li>
+      </ul>
+      <p>On this website: use the <b>A-</b>, <b>A</b> and <b>A+</b> buttons to change the text size, and <b>High contrast</b> for clearer colours. Every page has these buttons, and all pictures have text descriptions (<code>alt</code>).</p>
     </div>
 
     <p class="top-link"><a href="#top">&uarr; back to top</a></p>
