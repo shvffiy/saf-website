@@ -45,17 +45,20 @@
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
 
   <main>
 
-   <div class="glow-border">
+   <div class="glow-border" id="details">
     <table>
       <caption>&hearts; All about me &hearts;</caption>
       <tr>
@@ -109,7 +112,7 @@
    </div>
 
 
-<section class="note">
+<section class="note" id="funfacts">
   <h2>Fun facts about me &#9733;</h2>
   <ol>
     <li>The middle child of 3 siblings.</li>
@@ -119,7 +122,7 @@
     <li>I have a soft spot for cute things.</li>
   </ol>
 
-<h3>My favourite treats &hearts;</h3>
+<h3 id="treats">My favourite treats &hearts;</h3>
 <table class="treats">
   <tr>
     <th>Food &#127830;</th>
@@ -139,7 +142,7 @@
 </table>
 </section>
 
-<h2 class="ribbon">My Hobbies</h2>
+<h2 class="ribbon" id="hobbies">My Hobbies</h2>
 <p class="center">&#128073; Tap a picture to open it!</p>
 
 <div class="hobbies">
