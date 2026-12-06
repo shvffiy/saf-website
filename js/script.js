@@ -107,9 +107,6 @@ if (window.location.hash) {
   }
 }
 
-
-// ===== SEARCH MY WEBSITE =====
-// every searchable part of the website: [title, link, keywords]
 var searchData = [
   ["Home", "index.html", "home welcome diary digital reader"],
   ["About me", "index.html#about", "about me saffiyah student uitm segamat introduction adore music movies rainy cafe"],
@@ -153,7 +150,6 @@ var searchData = [
   ["Accessibility help", "sitemap.html#accessibility", "accessibility help screen reader nvda narrator zoom text size contrast disability"]
 ];
 
-// runs when the Search button is pressed
 function siteSearch() {
   var q = document.getElementById("searchbox").value.toLowerCase().trim();
   var out = document.getElementById("search-results");
@@ -192,10 +188,10 @@ function siteSearch() {
     out.innerHTML = "<p>" + found + " result(s) for \"" + safeQ + "\":</p><ul>" + list + "</ul>";
   }
 
-  return false;   // stops the page from reloading
+  return false;  
 }
 
-// optional: search the same words on Google, limited to this website
+
 function googleSearch() {
   var q = document.getElementById("searchbox").value;
   window.open("https://www.google.com/search?q=" + encodeURIComponent(q + " site:shvffiy.github.io/saf-website"), "_blank");
