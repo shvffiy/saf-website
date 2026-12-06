@@ -41,19 +41,22 @@
     <button onclick="textSize(16)">A</button>
     <button onclick="textSize(20)">A+</button>
     <button onclick="toggleContrast()">High contrast</button>
-    <form class="search" action="https://www.google.com/search" method="get" target="_blank">
-      <input type="hidden" name="as_sitesearch" value="shvffiy.github.io/saf-website">
-      <input type="text" name="q" placeholder="Search my site..." aria-label="Search this website">
+    <form class="search" onsubmit="return siteSearch()">
+      <input type="text" id="searchbox" placeholder="Search my site..." aria-label="Search this website">
       <button type="submit">Search</button>
+      <button type="button" onclick="googleSearch()">Google</button>
     </form>
+    <a class="help-btn" href="sitemap.html#accessibility">Accessibility help</a>
   </div>
+
+  <div id="search-results" class="results"></div>
 
 
   <main>
 
     <div class="book">
 
-      <div class="book-page cover cover-front">
+      <div class="book-page cover cover-front" id="cover">
   <div class="cover-text">
     <p class="big-sticker">&#127872;</p>
     <h2>Saffiyah's Photobook</h2>
@@ -63,7 +66,7 @@
   </div>
 </div>
      
-      <div class="book-page">
+      <div class="book-page" id="strips">
         <h2 class="ribbon">Photobooth Strips</h2>
         <div class="strips-row">
           <div class="photostrip strip-a">
@@ -88,7 +91,7 @@
       </div>
 
      
-            <div class="book-page">
+            <div class="book-page" id="moments">
         <h2 class="ribbon">Favourite Moments</h2>
         <p class="center">Tap a picture to open it big!</p>
         <div class="thumbs">
@@ -101,7 +104,7 @@
 
       
       
-      <div class="book-page">
+      <div class="book-page" id="cat-photos">
         <h2 class="ribbon">My Cats &#128062;</h2>
         <p class="center">Ren &amp; Yen, and other Oyens Family &hearts;</p>
         <div class="thumbs">
@@ -114,7 +117,7 @@
         </div>
       </div>
 
-      <div class="book-page">
+      <div class="book-page" id="video">
         <h2 class="ribbon">The People Who Saved Me</h2>
         <div class="center">
           <video controls width="450">
@@ -126,7 +129,7 @@
       </div>
 
 
-      <div class="book-page cover">
+      <div class="book-page cover" id="end">
         <p class="big-sticker">&#128150;</p>
         <h2>The End... for now!</h2>
         <p>Thank you for flipping through my photobook.</p>
